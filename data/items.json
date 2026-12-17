@@ -1,0 +1,49 @@
+    "name": "Barefoot Pinot Grigio",
+    "drink_type": "Wine"
+  },
+  {
+    "id": 12,
+    "name": "Maker's Mark",
+    "drink_type": "Bourbon Whiskey"
+  },
+  {
+    "id": 13,
+    "name": "Jack Daniel's Old No. 7",
+    "drink_type": "Tennessee Whiskey"
+  },
+  {
+    "id": 14,
+    "name": "Tito's Handmade Vodka",
+    "drink_type": "Vodka"
+  },
+  {
+    "id": 15,
+    "name": "Bacardi Superior",
+    "drink_type": "Rum"
+  },
+  {
+    "id": 16,
+    "name": "White Claw Black Cherry",
+    "drink_type": "Hard Seltzer"
+  },
+  {
+    "id": 17,
+    "name": "Corona Extra",
+    "drink_type": "Beer"
+  },
+  {
+    "id": 18,
+    "name": "Monster Original",
+    "drink_type": "Energy Drink"
+  },
+  {
+    "id": 19,
+    "name": "Fairlife Chocolate Milk",
+    "drink_type": "Flavored Milk"
+  },
+  {
+    "id": 20,
+    "name": "Topo Chico",
+    "drink_type": "Sparkling Water"
+  }
+]
